@@ -1,0 +1,15 @@
+name: Research proposal
+description: Submit a source, claim or research question
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim, source URL/DOI, date and evidence type
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits, counterevidence, rights and conflicts
+    validations:
+      required: true

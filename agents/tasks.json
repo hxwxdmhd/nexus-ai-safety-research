@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ENG",
+    "task": "Track Torvalds and upstream kernel guidance; compare revisions, produce testable policy diff",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "HINTON",
+    "task": "Extract dated primary statements, separate hypothesis from evidence; identify curriculum and ethics questions",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "ALT",
+    "task": "Compare alternative alignment methods, assumptions and counterevidence",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "SOCIAL",
+    "task": "Track public campaigns and creators, funding disclosures and source claims",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "LIT",
+    "task": "Search papers, replications and negative results; deduplicate DOI and versions",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "GAPS",
+    "task": "Generate falsifiable questions from verified project gaps; propose controls and metrics",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "RIGHTS",
+    "task": "Check per-artifact rights and provenance; default deny uploads and training",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  },
+  {
+    "id": "REVIEW",
+    "task": "Independently verify citations, methodology and evidence; no merge",
+    "mode": "read-only",
+    "output": "review proposal",
+    "human_gate": true
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "torvalds-audionoise",
+    "topic": "engineering",
+    "type": "primary",
+    "url": "https://github.com/torvalds/AudioNoise",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "kernel-tools",
+    "topic": "engineering",
+    "type": "primary",
+    "url": "https://cdn.kernel.org/doc/html/latest/process/generated-content.html",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "kernel-v7",
+    "topic": "engineering",
+    "type": "primary",
+    "url": "https://kernel.org/doc/html/v7.0/process/coding-assistants.html",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "hinton-pbs",
+    "topic": "developmental-alignment",
+    "type": "primary",
+    "url": "https://pr.pbs.org/video/geoffrey-hinton-biumi2/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "hinton-vienna",
+    "topic": "developmental-alignment",
+    "type": "primary",
+    "url": "https://www.youtube.com/watch?v=TNffIt8eRb0",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "hinton-transcript",
+    "topic": "developmental-alignment",
+    "type": "secondary",
+    "url": "https://www.speechlib.org/en/speeches/is-ai-like-us-and-will-it-like-us-vienna-godel-lecture-2026",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "anthropic-pretraining",
+    "topic": "training",
+    "type": "primary",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "lawzero",
+    "topic": "alternative-architecture",
+    "type": "primary",
+    "url": "https://lawzero.org/en/research",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "metr",
+    "topic": "evaluations",
+    "type": "primary",
+    "url": "https://metr.org/risk-assessment/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "gradient",
+    "topic": "research",
+    "type": "primary",
+    "url": "https://www.gradientinstitute.org/research-publications/three-ai-safety-programs-of-work-we-want-to-collaborate-with-you-on",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "apollo",
+    "topic": "deception",
+    "type": "watchlist",
+    "url": "https://www.apolloresearch.ai/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "redwood",
+    "topic": "control",
+    "type": "watchlist",
+    "url": "https://www.redwoodresearch.org/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "transluce",
+    "topic": "interpretability",
+    "type": "watchlist",
+    "url": "https://transluce.org/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "team-human",
+    "topic": "campaign",
+    "type": "advocacy",
+    "url": "https://www.teamhuman.org/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "pauseai",
+    "topic": "campaign",
+    "type": "advocacy",
+    "url": "https://pauseai.info/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "controlai",
+    "topic": "campaign",
+    "type": "advocacy",
+    "url": "https://controlai.org/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "fli",
+    "topic": "campaign",
+    "type": "advocacy",
+    "url": "https://futureoflife.org/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "cais",
+    "topic": "research",
+    "type": "watchlist",
+    "url": "https://safe.ai/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "report",
+    "topic": "research",
+    "type": "watchlist",
+    "url": "https://internationalaisafetyreport.org/",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "robert-miles",
+    "topic": "creator",
+    "type": "watchlist",
+    "url": "https://www.youtube.com/channel/UCLB7AzTwc6VFZrBsO2ucBMg",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "mlst",
+    "topic": "creator",
+    "type": "watchlist",
+    "url": "https://www.youtube.com/@MachineLearningStreetTalk",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  },
+  {
+    "id": "kurzgesagt",
+    "topic": "creator",
+    "type": "watchlist",
+    "url": "https://www.youtube.com/@kurzgesagt",
+    "review": "pending",
+    "checked_on": "2026-12-15",
+    "rights": "link-only"
+  }
+]

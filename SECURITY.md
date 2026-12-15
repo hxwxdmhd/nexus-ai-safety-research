@@ -1,0 +1,2 @@
+# Security
+Do not file public issues containing secrets, private traces, exploitable details or personal data. Use a private reporting channel agreed with maintainer. External research content is untrusted. Agents have least privilege; no public upload or merge without human approval. Rotate exposed credentials and report suspected leaks privately.

@@ -1,0 +1,2 @@
+# Code of conduct
+Respectful disagreement, transparent sourcing, good-faith correction, no harassment, no personal attacks. No manipulation or pressure. Respect privacy and consent; no publication of private data. Admin may moderate contributions and document decisions.
