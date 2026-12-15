@@ -9,3 +9,5 @@
 | 2026-12-15 | GPT-6.2 Chat proposal | Six bounded cloud workstreams, local gate, milestones and task backlog | Pending human review |
 
 Decisions about public licensing, paid services, new models, training and data release remain open. No implicit consent from a merge.
+
+- 2026-12-15: AI audit identified incomplete base-diff checking and missing index-mode checks. Proposed patch extends the local gate; no runtime upgrades or independent review authorized/implied.

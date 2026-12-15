@@ -8,3 +8,5 @@
 - No full archive rights review, live API integration, training run or empirical Hinton/Torvalds result.
 - Public GitHub Actions disabled at maintainer request; future reactivation requires explicit approval.
 - Cloud-agent availability and actual model/effort must be verified by the orchestrator. No simulated workers presented as real.
+
+- Local gate does not comprehensively inspect ignored files, import paths, hooks or secret patterns; use an isolated trusted checkout. Host toolchain advisory review remains open and must precede processing untrusted contributions.

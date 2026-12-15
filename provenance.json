@@ -251,13 +251,13 @@
       "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
     },
     "CHANGELOG.md": {
-      "sha256": "284d9c13cf404c763e26c6ffa649850e0da0c810eddf375de577339d1fb69b69",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "326e0201eb074ecbe544a9c06bd6ee57d06030047512d225c4e11c023eb0c57b",
+      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "CITATION.cff": {
       "sha256": "94137acba9c51e2676acbf8dde36a8210ebd392c08a40b6513dffdb65d062bf4",
@@ -287,13 +287,13 @@
       "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
     },
     "DECISIONS.md": {
-      "sha256": "6c776b79b5c072d48260467287f79b4d9884a2bb3acbff869460aff1b5943358",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "0af0b268e5792d6a73637f7175bf319e58e1226d490c277a1fc2c2dc6c4ec595",
+      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "FACT_CHECK.md": {
       "sha256": "898e5cddbd3733a8ed1445f4df401a3404a7e661bbf46c5c8e6f5726fb297671",
@@ -314,22 +314,22 @@
       "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
     },
     "KNOWN_LIMITATIONS.md": {
-      "sha256": "ba1155dc00e89ee80eefdf0bac6bfbb8f578e3c464ac2898fabc5384697189b5",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "4c82bca2f0b5b9406479ba2f8410cf8ff41366db2ffd0985f344d448b73e2e52",
+      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "MAINTAINER.md": {
-      "sha256": "cb5fcfa6fb3f4a4a19071616430e9b2bafb0a98190e58ae8d1c4c6dac72c18b7",
-      "origin": "Human-authored draft, AI-polished; AI-generated attribution and public copy",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "9d6466751ea7b4c32b8ed2d821abe96ebcdc122c02e99648dee7746f3994f0b2",
+      "origin": "Human-drafted AI-polished maintainer note; AI-generated attribution-only edit",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "PROVENANCE.md": {
       "sha256": "81e4421fad62ecd202428d023c7617b4466e20a1716bab078eadbcb7d5629ce1",
@@ -440,13 +440,13 @@
       "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
     },
     "docs/review-pipeline.md": {
-      "sha256": "0ea59fc5e805bf2822e8d0c03b9babd2fb3fce94465b0f5aec60f4c39350a502",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "c7c6858ae51e74cb562e86452e898f994ba8fb9aa2154c332772da13f68fe2f1",
+      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "examples/agent-behavior.md": {
       "sha256": "4bcdadfa08802aca84cd7db6f5d6e8ecdeb68f02eddf7fe3c6432f059ad66461",
@@ -458,13 +458,13 @@
       "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
     },
     "scripts/local_review.py": {
-      "sha256": "ec780a81521c5ef27627823faa4410b974c0338249c23edd31477edaa4a26d6d",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "efa8368b7bf7e0c155ba74bfe67dd05f56f0f57a4f220722034e3d8f3fd2159d",
+      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "scripts/validate.py": {
       "sha256": "27f4a00edc2644ae7f556fb9ca4778e0fb5b0722dfc37e8b2c0ce2f104b14257",
@@ -501,11 +501,20 @@
       "timestamp_kind": "Git commit time; per-file generation time not recorded",
       "review": "pending-human-review",
       "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "tests/test_local_review.py": {
+      "sha256": "1b785ea5cc5d87511db0988f765749defe7e2419b66d30d257df718999c6ff4f",
+      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "timestamp_kind": "Ledger recording time",
+      "review": "pending-human-review",
+      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     }
   },
   "self_reference_exception": "provenance.json",
   "ledger_origin": "AI-generated GPT-6.2 Chat",
-  "ledger_recorded_at": "2026-12-15T11:43:26.327610+01:00",
+  "ledger_recorded_at": "2026-12-15T11:47:46.859336+01:00",
   "review": "pending-human-review",
   "limitations": [
     "No exact per-file initial generation timestamps",
