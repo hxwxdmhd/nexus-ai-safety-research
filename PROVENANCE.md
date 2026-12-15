@@ -12,3 +12,6 @@ Run `git add <changed files>` then update provenance ledger and stage it; run `p
 
 ## Expanded attribution
 See AI_USAGE.md for distinct human/AI contribution types, commit-message polishing, decision records and separate factual/technical/scientific reviews. Public hosted CI is disabled; the local gate validates the staged tree. A human-reviewed claim requires named reviewer, timestamp and review evidence; metadata alone cannot authenticate that evidence.
+
+## Execution evidence (Codex P1 correction)
+The ledger execution_evidence array records exact argv, observed exit codes (null if unknown), results, timestamp meaning and the tested commit or staged tree. Retrospective entries explicitly identify their evidence source and gaps. After validating a candidate tree, record its evidence in the ledger and stage it; a final verification of the resulting tree is reported separately in the PR to avoid self-reference. Do not claim that adding evidence leaves the tested tree unchanged. Review failure/unknown outcomes rather than overwriting them. The validator checks structure, not authenticity or completeness of a claimed execution transcript.

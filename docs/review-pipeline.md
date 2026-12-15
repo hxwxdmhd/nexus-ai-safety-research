@@ -13,3 +13,5 @@ GitHub Actions is intentionally disabled for the public NEXUS repository. Do not
 The local script performs syntax parsing, unittest, catalog/provenance checks, staged diff whitespace checks, conflict-marker checks and prohibited tracked artifact checks. It is not a full secret scanner or vulnerability scanner. No automatic uploads, merges, downloads or installs.
 
 The gate also verifies that the resolved base is an ancestor, checks the entire base-to-index diff, rejects unmerged index entries, symlinks/submodules and non-ignored untracked files. Run only trusted, reviewed code in an isolated environment; ignored files, runtime imports, hooks, secrets and CVEs are not comprehensively screened. A successful test is not a security certification.
+
+Record exact command argv and exit codes in provenance.json execution_evidence, with tested commit or index tree, timestamp and evidence source. A final run after evidence-only changes must be reported separately in the PR. Unknown historical results stay unknown.

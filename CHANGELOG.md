@@ -21,3 +21,6 @@ Dates below are Europe/Berlin; exact generation times were not captured for init
 
 ### Follow-up gate correction (2026-12-15)
 - Check the entire base-to-index diff instead of only the latest staged patch; reject unmerged/non-regular index entries and non-ignored untracked files. Add four regression tests. Record base and index-tree IDs. Independent review remains open.
+
+### Execution evidence correction (2026-12-15)
+- Address Codex P1 on PR #1: record historical exact commands, results, exit codes and explicit evidence gaps in provenance.json. Add evidence validation and negative tests; distinguish tested tree from later evidence-only updates. No independent review or merge claimed.

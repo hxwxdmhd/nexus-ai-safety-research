@@ -251,13 +251,13 @@
       "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
     },
     "CHANGELOG.md": {
-      "sha256": "326e0201eb074ecbe544a9c06bd6ee57d06030047512d225c4e11c023eb0c57b",
-      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "sha256": "656fa72704a39067cbae01b1c07daf38992358b02d9df68c096747be8acbced5",
+      "origin": "Human-directed AI-generated P1 correction",
       "model": "GPT-6.2 (Chat); reasoning setting unknown",
-      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "recorded_at": "2026-12-15T11:53:17.735390+01:00",
       "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
+      "prompt_summary": "Address Codex P1: exact commands, results, exit codes and unknown historical evidence"
     },
     "CITATION.cff": {
       "sha256": "94137acba9c51e2676acbf8dde36a8210ebd392c08a40b6513dffdb65d062bf4",
@@ -332,13 +332,13 @@
       "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
     },
     "PROVENANCE.md": {
-      "sha256": "81e4421fad62ecd202428d023c7617b4466e20a1716bab078eadbcb7d5629ce1",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "c4e2935a83bf06b2ccc308cd05e171d8286dbe1aef1f1e8ce1765082e32fdc52",
+      "origin": "Human-directed AI-generated P1 correction",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:53:17.735390+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Address Codex P1: exact commands, results, exit codes and unknown historical evidence"
     },
     "README.md": {
       "sha256": "07ffe6b4926acc1244df874a947bf86f73f7e5dbcff39a3326fed4334973befe",
@@ -440,13 +440,13 @@
       "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
     },
     "docs/review-pipeline.md": {
-      "sha256": "c7c6858ae51e74cb562e86452e898f994ba8fb9aa2154c332772da13f68fe2f1",
-      "origin": "Human-directed AI-generated audit patch; earlier attribution preserved in Git",
+      "sha256": "6d4e4aaf360e5e565ffc6be0b0a5999eb8a0049125476c5d698897620adf2e79",
+      "origin": "Human-directed AI-generated P1 correction",
       "model": "GPT-6.2 (Chat); reasoning setting unknown",
-      "recorded_at": "2026-12-15T11:47:46.859336+01:00",
+      "recorded_at": "2026-12-15T11:53:17.735390+01:00",
       "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Audit latest review branch; fix local gate gaps, preserve CI disabled and human review; minimize private identifiers"
+      "prompt_summary": "Address Codex P1: exact commands, results, exit codes and unknown historical evidence"
     },
     "examples/agent-behavior.md": {
       "sha256": "4bcdadfa08802aca84cd7db6f5d6e8ecdeb68f02eddf7fe3c6432f059ad66461",
@@ -476,22 +476,22 @@
       "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
     },
     "scripts/validate_provenance.py": {
-      "sha256": "5e86dc732471d781f96a76c04f0be70c6a1a61d3b8c3d2d73a445e1ea1cce51b",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "32fbe5fd84a98b310ffcff6e5bf4af17d99c83de9e824242e8b879d922839ce1",
+      "origin": "Human-directed AI-generated P1 correction",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:53:17.735390+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Address Codex P1: exact commands, results, exit codes and unknown historical evidence"
     },
     "tests/test_provenance.py": {
-      "sha256": "df4e8e07cd077cf100b8153363605c8fc779f31f5a758b36b7e04bf6f03e90b1",
-      "origin": "Human-directed AI-generated patch",
-      "model": "GPT-6.2 (Chat); reasoning effort unknown",
-      "recorded_at": "2026-12-15T11:43:26.327610+01:00",
-      "timestamp_kind": "Ledger recording time, not exact generation time",
+      "sha256": "940d52c820ea06586368bf4060bfbf6066327a4cf7fc9780df436fed84861bc1",
+      "origin": "Human-directed AI-generated P1 correction",
+      "model": "GPT-6.2 (Chat); reasoning setting unknown",
+      "recorded_at": "2026-12-15T11:53:17.735390+01:00",
+      "timestamp_kind": "Ledger recording time",
       "review": "pending-human-review",
-      "prompt_summary": "Maintainer requested permanent attribution, IST/SOLL, up to six cloud agents, disable public CI, milestones, tasks, local review, retrospective changelog"
+      "prompt_summary": "Address Codex P1: exact commands, results, exit codes and unknown historical evidence"
     },
     "tests/test_validate.py": {
       "sha256": "6ad402ecc9011a566a12a10f870383fdf512e5426a3bf491c8cea72f8521d4a5",
@@ -514,7 +514,7 @@
   },
   "self_reference_exception": "provenance.json",
   "ledger_origin": "AI-generated GPT-6.2 Chat",
-  "ledger_recorded_at": "2026-12-15T11:47:46.859336+01:00",
+  "ledger_recorded_at": "2026-12-15T11:53:46.013661+01:00",
   "review": "pending-human-review",
   "limitations": [
     "No exact per-file initial generation timestamps",
@@ -766,6 +766,314 @@
       },
       "removed_files": [
         ".github/workflows/validate.yml"
+      ]
+    }
+  ],
+  "execution_evidence": [
+    {
+      "id": "initial-public-bootstrap",
+      "subject_commit": "e352fc1a6334dce5a37379d1ba4c236784bfba3a",
+      "time": "2026-12-15T10:53:13+01:00",
+      "time_kind": "commit time; exact test times unknown",
+      "evidence": "Retrospective transcription of observed tool output; successful check=True commands continued to commit. Raw output not persisted in repo.",
+      "checks": [
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-v"
+          ],
+          "exit_code": 0,
+          "result": "5 tests, OK"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate.py"
+          ],
+          "exit_code": 0,
+          "result": "22 source records"
+        }
+      ]
+    },
+    {
+      "id": "codex-reviewed-correction",
+      "subject_commit": "e4dfd9f4c7804be22f68eae67f367684fef08452",
+      "time": "2026-12-15T11:12:52+01:00",
+      "time_kind": "commit time; exact test times unknown",
+      "evidence": "Retrospective transcription of observed Remote Desktop Commander output. Commands used subprocess.run(check=True); successful continuation establishes exit 0. No independently retained raw transcript or exact per-command timestamps.",
+      "checks": [
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--cached",
+            "--check"
+          ],
+          "exit_code": 0,
+          "result": "No reported whitespace errors"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-v"
+          ],
+          "exit_code": 0,
+          "result": "10 tests, OK"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate.py"
+          ],
+          "exit_code": 0,
+          "result": "22 source records"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate_provenance.py"
+          ],
+          "exit_code": 0,
+          "result": "26 tracked file hashes; ledger self-reference excepted"
+        }
+      ]
+    },
+    {
+      "id": "offline-review-foundation",
+      "subject_commit": "64c5d3ce6d5e93963efa6d5e0ddd3c3b9b9f4b04",
+      "time": "2026-12-15T11:43:55+01:00",
+      "time_kind": "commit time; exact original test times unknown",
+      "evidence": "Original gate reported passed in commit message; original exact invocation/output unavailable. Subsequent read-only audit observed 11 unittest cases OK, 22 sources and 34 tracked hashes; do not attribute rerun to original execution.",
+      "checks": [
+        {
+          "argv": null,
+          "exit_code": null,
+          "result": "Original local gate reported passed; exact command and exit code unknown"
+        }
+      ]
+    },
+    {
+      "id": "hardened-local-gate",
+      "subject_commit": "32d6c7f89dfbad06c34fba44d0b787e253458331",
+      "time": "2026-12-15T11:48:20.341365+01:00",
+      "time_kind": "observed gate start; per-command times unknown",
+      "evidence": "Retrospective transcription of observed Remote Desktop Commander output. Inner commands printed EXIT 0; overall gate printed LOCAL CHECKS PASSED. The recorded staged tree was a1bf40a82e00ac676c9ca9acefc64d9679926719.",
+      "checks": [
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/local_review.py",
+            "--base",
+            "origin/main"
+          ],
+          "exit_code": 0,
+          "result": "LOCAL CHECKS PASSED"
+        },
+        {
+          "argv": [
+            "git",
+            "--version"
+          ],
+          "exit_code": 0,
+          "result": "git version 2.50.1.windows.1"
+        },
+        {
+          "argv": [
+            "git",
+            "merge-base",
+            "--is-ancestor",
+            "e352fc1a6334dce5a37379d1ba4c236784bfba3a",
+            "HEAD"
+          ],
+          "exit_code": 0,
+          "result": "Base ancestor check passed"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--cached",
+            "--check",
+            "e352fc1a6334dce5a37379d1ba4c236784bfba3a",
+            "--"
+          ],
+          "exit_code": 0,
+          "result": "No reported whitespace errors"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--cached",
+            "--check"
+          ],
+          "exit_code": 0,
+          "result": "No reported whitespace errors"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0,
+          "result": "No reported whitespace errors"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--exit-code"
+          ],
+          "exit_code": 0,
+          "result": "No unstaged changes"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-v"
+          ],
+          "exit_code": 0,
+          "result": "15 tests, OK"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate.py"
+          ],
+          "exit_code": 0,
+          "result": "22 source records"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate_provenance.py"
+          ],
+          "exit_code": 0,
+          "result": "35 tracked file hashes; ledger self-reference excepted"
+        }
+      ]
+    },
+    {
+      "id": "p1-candidate-gate",
+      "subject_tree": "5c186783dbc8a6eaf27460e076e6b5e1b225a510",
+      "time": "2026-12-15T11:53:19.373057+01:00",
+      "time_kind": "observed gate start",
+      "evidence": "Actual current run captured by wrapper; child argv as printed by local gate (no arguments contain spaces), exit codes observed. This tree precedes recording its own evidence.",
+      "checks": [
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/local_review.py",
+            "--base",
+            "origin/main"
+          ],
+          "exit_code": 0,
+          "result": "LOCAL CHECKS PASSED; full output captured in local audit log"
+        },
+        {
+          "argv": [
+            "git",
+            "--version"
+          ],
+          "exit_code": 0,
+          "result": "git version 2.50.1.windows.1"
+        },
+        {
+          "argv": [
+            "git",
+            "merge-base",
+            "--is-ancestor",
+            "e352fc1a6334dce5a37379d1ba4c236784bfba3a",
+            "HEAD"
+          ],
+          "exit_code": 0,
+          "result": "No output; exit 0"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--cached",
+            "--check",
+            "e352fc1a6334dce5a37379d1ba4c236784bfba3a",
+            "--"
+          ],
+          "exit_code": 0,
+          "result": "No output; exit 0"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--cached",
+            "--check"
+          ],
+          "exit_code": 0,
+          "result": "No output; exit 0"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0,
+          "result": "No output; exit 0"
+        },
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--exit-code"
+          ],
+          "exit_code": 0,
+          "result": "No output; exit 0"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-v"
+          ],
+          "exit_code": 0,
+          "result": "test_regular (test_local_review.IndexTests.test_regular) ... ok\ntest_submodule (test_local_review.IndexTests.test_submodule) ... ok\ntest_symlink (test_local_review.IndexTests.test_symlink) ... ok\ntest_unmerged (test_local_review.IndexTests.test_unmerged) ... ok\ntest_changed_hash (test_provenance.ProvenanceTests.test_changed_hash) ... ok\ntest_execution_evidence_required (test_provenance.ProvenanceTests.test_execution_evidence_required) ... ok\ntest_false_review (test_provenance.ProvenanceTests.test_false_review) ... ok\ntest_human_review_requires_evidence (test_provenance.ProvenanceTests.test_human_review_requires_evidence) ... ok\ntest_missing_attribution (test_provenance.ProvenanceTests.test_missing_attribution) ... ok\ntest_missing_exit_code (test_provenance.ProvenanceTests.test_missing_exit_code) ... ok\ntest_missing_file (test_provenance.ProvenanceTests.test_missing_file) ... ok\ntest_unknown_exit_explicit (test_provenance.ProvenanceTests.test_unknown_exit_explicit) ... ok\ntest_valid (test_provenance.ProvenanceTests.test_valid) ... ok\ntest_duplicate (test_validate.CatalogTest.test_duplicate) ... ok\ntest_invalid_url (test_validate.CatalogTest.test_invalid_url) ... ok\ntest_missing (test_validate.CatalogTest.test_missing) ... ok\ntest_unsafe_rights (test_validate.CatalogTest.test_unsafe_rights) ... ok\ntest_valid (test_validate.CatalogTest.test_valid) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.001s\n\nOK"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate.py"
+          ],
+          "exit_code": 0,
+          "result": "Validated 22 source records"
+        },
+        {
+          "argv": [
+            "C:\\Python314\\python.exe",
+            "scripts/validate_provenance.py"
+          ],
+          "exit_code": 0,
+          "result": "Verified provenance for 35 tracked files; ledger self-reference excepted"
+        }
       ]
     }
   ]
