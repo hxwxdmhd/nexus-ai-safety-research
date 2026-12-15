@@ -17,3 +17,7 @@ class ProvenanceTests(unittest.TestCase):
     def test_false_review(self):
         self.row["review"]="AI-approved"
         with self.assertRaises(ValueError): verify(self.ledger, {"a.md":"a"})
+
+    def test_human_review_requires_evidence(self):
+        self.row["review"]="human-reviewed"
+        with self.assertRaises(ValueError): verify(self.ledger, {"a.md":"a"})

@@ -8,4 +8,7 @@ See provenance.json for original commit and per-file origin, SHA-256 of Git blob
 
 For every contribution: identify human author/maintainer and actual AI tools/model (state unknowns), interface, effort setting and its evidence, date/time with timezone, affected portions, prompt or privacy-safe summary, source links, commands/results, known defects and review status. Store private prompts/logs locally if lawful; do not expose secrets or personal data. A summary is not a full transcript. Never fabricate missing timestamps, settings, citations or approval. No AI DCO signoff. Keep prior versions and corrections, do not rewrite history to hide mistakes.
 
-Run `git add <changed files>` then update provenance ledger and stage it; run `python scripts/validate_provenance.py`. CI checks the staged Git tree against the ledger. Hash consistency is not proof of truthful attribution, license or scientific quality. Admin must review these separately.
+Run `git add <changed files>` then update provenance ledger and stage it; run `python scripts/validate_provenance.py`. The local gate checks the staged Git tree against the ledger. Hash consistency is not proof of truthful attribution, license or scientific quality. Admin must review these separately.
+
+## Expanded attribution
+See AI_USAGE.md for distinct human/AI contribution types, commit-message polishing, decision records and separate factual/technical/scientific reviews. Public hosted CI is disabled; the local gate validates the staged tree. A human-reviewed claim requires named reviewer, timestamp and review evidence; metadata alone cannot authenticate that evidence.

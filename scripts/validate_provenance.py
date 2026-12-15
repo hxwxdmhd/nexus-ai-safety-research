@@ -2,7 +2,7 @@
 import hashlib
 import json
 import subprocess
-from pathlib import Path
+from datetime import datetime
 
 LEDGER = "provenance.json"
 
@@ -27,6 +27,8 @@ def verify(ledger, actual):
         for key in ("origin", "model", "recorded_at", "review", "prompt_summary"):
             if not row.get(key):
                 raise ValueError("missing provenance: " + path + ":" + key)
+        if row["review"] == "human-reviewed" and not all(row.get(k) for k in ("reviewer", "reviewed_at", "review_evidence")):
+            raise ValueError("missing human review evidence: " + path)
         if row["review"] not in ("pending-human-review", "human-reviewed"):
             raise ValueError("invalid review state: " + path)
 
