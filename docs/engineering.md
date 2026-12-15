@@ -1,3 +1,5 @@
 # AI-assisted engineering
 Torvalds used AI for the AudioNoise visualizer (https://github.com/torvalds/AudioNoise). Kernel documentation emphasizes human responsibility, understandable submissions and test transparency (https://cdn.kernel.org/doc/html/latest/process/generated-content.html). The v7.0 AI guidance had an Assisted-by tag; later discussion changed this approach. These are historical source snapshots, not a timeless personal rulebook.
 NEXUS derived rules: inspect architecture, state assumptions, small patches, readable code, actual positive/negative/regression tests, independent review, show full diff and test evidence, license compliance, no agent signoff or auto-merge. Separate prototype from critical deployment. Track changes to upstream guidance. Test human comprehension and maintenance cost as well as pass rates.
+
+Apply the current upstream disclosure guidance directly via PROVENANCE.md and the staged-tree validator. See docs/combined-method.md; NEXUS requirements are local proposals, not verbatim Torvalds rules.

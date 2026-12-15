@@ -1,2 +1,4 @@
 # Governance
 Stages: proposed -> source checked -> methodology reviewed -> rights reviewed -> admin approved -> published; rejected/withdrawn are retained as metadata. Corrections are append-only in changelog where possible. Evidence labels: primary report, independent replication, observation, hypothesis, advocacy, commentary. Separate scientific confidence from popularity. Reviewer must be independent of implementer where feasible; conflicts and deviations recorded. Admin is final decision maker; automated checks are necessary but not sufficient. Sensitive findings: private review, redaction and responsible disclosure. No affiliation or nonprofit legal status claimed.
+
+The project has one human owner/maintainer (hxwxdmhd). AI-generated content is pending human review; no institutional or team affiliation is implied. Source claims and proposed synthesis must remain distinct.

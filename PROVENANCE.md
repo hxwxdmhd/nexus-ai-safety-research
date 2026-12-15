@@ -1,0 +1,11 @@
+# Authorship and provenance
+
+This is a single-maintainer project owned and directed by hxwxdmhd, not a team. AI is a tool, not a co-founder, human contributor, independent reviewer or signatory.
+
+The initial repository files were produced by ChatGPT (GPT-6.2, Chat). The owner identifies the initial session as "ChatGPT 6.2 High (Chat)"; the effort setting is owner-reported, not independently verifiable by this agent. Exact per-file generation timestamps were not captured in the initial session. Git author/committer timestamps are known and are not generation timestamps. No human review or human authorship is inferred from Git account attribution.
+
+See provenance.json for original commit and per-file origin, SHA-256 of Git blob contents, recorded timestamps, current patch provenance and review status. The ledger cannot hash itself without recursion: it is covered by its Git commit and explicitly listed as a self-reference exception. Imported bibliographic fields remain attributable to their external sources; AI-created export structure is not original authorship of research papers.
+
+For every contribution: identify human author/maintainer and actual AI tools/model (state unknowns), interface, effort setting and its evidence, date/time with timezone, affected portions, prompt or privacy-safe summary, source links, commands/results, known defects and review status. Store private prompts/logs locally if lawful; do not expose secrets or personal data. A summary is not a full transcript. Never fabricate missing timestamps, settings, citations or approval. No AI DCO signoff. Keep prior versions and corrections, do not rewrite history to hide mistakes.
+
+Run `git add <changed files>` then update provenance ledger and stage it; run `python scripts/validate_provenance.py`. CI checks the staged Git tree against the ledger. Hash consistency is not proof of truthful attribution, license or scientific quality. Admin must review these separately.

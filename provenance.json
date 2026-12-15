@@ -1,0 +1,444 @@
+{
+  "schema": 1,
+  "owner": "hxwxdmhd",
+  "human_team": false,
+  "initial_commit": "e352fc1a6334dce5a37379d1ba4c236784bfba3a",
+  "initial_commit_time": "2026-12-15T10:53:13+01:00",
+  "original_files": {
+    ".github/CODEOWNERS": {
+      "sha256": "c2c3da735534824b4418134cb068abc0bc35e3da75926b9a5c7ac1d4416fdd51",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    ".github/ISSUE_TEMPLATE/research.yml": {
+      "sha256": "604bbf028e53a24c43fe1607cc03b71f87709f8b1c06f2434cfd52254b948087",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "f9822a0b9d318faf0a99dc62a438aba946dee9bc36aeabf3ce1a7c8a69cd5ffb",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    ".github/workflows/validate.yml": {
+      "sha256": "d282cee80196905b065e07259abcac3810db46474e6a9d38a2b23765b6a0978d",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    ".gitignore": {
+      "sha256": "9b40c8ff21395ee5fc6c6f6ab2e1b3fda390bc46765c6605e1da85b00a13b809",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "AGENTS.md": {
+      "sha256": "9a38dd0d2e2a588a03cfe2185226aab723847da60c682d23024ba6883bba93e9",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "CHANGELOG.md": {
+      "sha256": "921cbe3e0407082b2d33aadddd7ad69ab9093aa8ffd044d82fda491a55fb9104",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "CITATION.cff": {
+      "sha256": "4f36f9bd03ef1e9c2b5b5da43fd53cc0504bc9f7a25b3e284cf0631e664429e4",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "sha256": "a270dff43c6e322c7d9ae212a88117cfc29e0fa2dfca8c25b63b11b53d70bd15",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "e609f53df78344f3d58af63369c71fa4bdf7bfeade4430f63c4a6e712d262c3c",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "GOVERNANCE.md": {
+      "sha256": "cb97b92aff4540d040af2f24c2185534de949ae7c274ef6bb8e70d32e417b993",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "README.md": {
+      "sha256": "16d497e2612f5f686e2fa4fee3d5ff6d8c889bcfb0e8331375b5e414cead286d",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "RIGHTS.md": {
+      "sha256": "e966e7434ff6b1fd1efaf009781339194719460616e8cb510e192e309206fc04",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "SECURITY.md": {
+      "sha256": "d22147705cabe28eb51e4c648ee0a675714a6464c09cd1a821f14a9619cd09d5",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "agents/tasks.json": {
+      "sha256": "7555aed2e96b6bba36ed0e1b4b78da4ae598b6bf215a86e7a877d427f756396a",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "data/sources.json": {
+      "sha256": "d34fffd3968fc3854a7be22eff9b42b66735859e364b6108b01971b324221439",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "docs/engineering.md": {
+      "sha256": "4063c74567248d58ccb5b07a85cd45998b364debed30d7f4976d0f52bc831a04",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "docs/hinton.md": {
+      "sha256": "ae041b2a9e8974a654dd14832bc3160835dc2b4392d95976fb03ed58f70c8412",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "docs/research-agenda.md": {
+      "sha256": "64aed7f2f93b408810001a5260255169e9e1bc484e7f3ac5b024250d09844b10",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "scripts/validate.py": {
+      "sha256": "27f4a00edc2644ae7f556fb9ca4778e0fb5b0722dfc37e8b2c0ce2f104b14257",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "tests/test_validate.py": {
+      "sha256": "6ad402ecc9011a566a12a10f870383fdf512e5426a3bf491c8cea72f8521d4a5",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    }
+  },
+  "current_files": {
+    ".github/CODEOWNERS": {
+      "sha256": "c2c3da735534824b4418134cb068abc0bc35e3da75926b9a5c7ac1d4416fdd51",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    ".github/ISSUE_TEMPLATE/research.yml": {
+      "sha256": "604bbf028e53a24c43fe1607cc03b71f87709f8b1c06f2434cfd52254b948087",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "0a0d7aa80fc31a4ebd5ab146bf1dd7e2665e3b32ac38119a75e9d4dd6de9104b",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    ".github/workflows/validate.yml": {
+      "sha256": "9fcdb1ecbe211f49d9028bfcfc26c05f3174abea543c166496ce491678d80828",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    ".gitignore": {
+      "sha256": "9b40c8ff21395ee5fc6c6f6ab2e1b3fda390bc46765c6605e1da85b00a13b809",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "AGENTS.md": {
+      "sha256": "d94f25a26a3464348950556514b031015f6b5b0a4d91d59de3f6d7c12c97f8d8",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "CHANGELOG.md": {
+      "sha256": "6c6d16f8a662262d07075d6ccac7df5f705867d5b0e997a0df7624f04c91ef61",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "CITATION.cff": {
+      "sha256": "94137acba9c51e2676acbf8dde36a8210ebd392c08a40b6513dffdb65d062bf4",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "sha256": "a270dff43c6e322c7d9ae212a88117cfc29e0fa2dfca8c25b63b11b53d70bd15",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "841f54496566b3db9283bdcf381e4b8e05f0bf94312bdcb62259e8f1ae7296da",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "GOVERNANCE.md": {
+      "sha256": "b3c643133bb58ed9549429e9ac8797e453fddb16e38ff786f41d4b592575907e",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "PROVENANCE.md": {
+      "sha256": "41982aec9afb0b92840aed6eb8d307fa494cb45761d3a81364cc4e1fa8a893ea",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "README.md": {
+      "sha256": "24459680c8f071f4afa4b02d459a43bb27a3492f4b61cd12a01b92fe764b36d7",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "RIGHTS.md": {
+      "sha256": "e966e7434ff6b1fd1efaf009781339194719460616e8cb510e192e309206fc04",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "SECURITY.md": {
+      "sha256": "d22147705cabe28eb51e4c648ee0a675714a6464c09cd1a821f14a9619cd09d5",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "agents/tasks.json": {
+      "sha256": "7555aed2e96b6bba36ed0e1b4b78da4ae598b6bf215a86e7a877d427f756396a",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "data/sources.json": {
+      "sha256": "d34fffd3968fc3854a7be22eff9b42b66735859e364b6108b01971b324221439",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "docs/combined-method.md": {
+      "sha256": "a65a73061baaafa8c2d6534ac787202fb70a2b26ce517e0b309fb0b2c9f852e9",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "docs/engineering.md": {
+      "sha256": "4c183576af962f1b584e9443703dc60ea05bf4684d70339c56da47b2cc6b743d",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "docs/hinton.md": {
+      "sha256": "1816a25dc6717e8f172108326adc627a880474e4097d6e03508eece805ca7c6c",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "docs/research-agenda.md": {
+      "sha256": "64aed7f2f93b408810001a5260255169e9e1bc484e7f3ac5b024250d09844b10",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "examples/agent-behavior.md": {
+      "sha256": "4bcdadfa08802aca84cd7db6f5d6e8ecdeb68f02eddf7fe3c6432f059ad66461",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "scripts/validate.py": {
+      "sha256": "27f4a00edc2644ae7f556fb9ca4778e0fb5b0722dfc37e8b2c0ce2f104b14257",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    },
+    "scripts/validate_provenance.py": {
+      "sha256": "83daab0f26c40bf51e2f43ac509002e76bcb9ce90d75d7c5ad9d87208a4d77fa",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "tests/test_provenance.py": {
+      "sha256": "8e2c7268ccd173c4ed1811075f941c70219373a9d6e25a2ab0fa974441453a87",
+      "origin": "AI-generated correction/addition; previous version retained in Git",
+      "model": "GPT-6.2 (Chat); effort setting not independently verified",
+      "recorded_at": "2026-12-15T11:12:35.327373+01:00",
+      "timestamp_kind": "Ledger recording time, not token generation time",
+      "review": "pending-human-review",
+      "prompt_summary": "Owner requested sole-maintainer wording, practical Torvalds/Hinton synthesis, and complete AI provenance; summary, not verbatim transcript"
+    },
+    "tests/test_validate.py": {
+      "sha256": "6ad402ecc9011a566a12a10f870383fdf512e5426a3bf491c8cea72f8521d4a5",
+      "origin": "AI-generated initial file",
+      "model": "GPT-6.2 (Chat); High owner-reported, not independently verified",
+      "recorded_at": "2026-12-15T10:53:13+01:00",
+      "timestamp_kind": "Git commit time; per-file generation time not recorded",
+      "review": "pending-human-review",
+      "prompt_summary": "Create public research foundation and separate private rights-review archive; summary, not verbatim transcript"
+    }
+  },
+  "self_reference_exception": "provenance.json",
+  "ledger_origin": "AI-generated GPT-6.2 Chat",
+  "ledger_recorded_at": "2026-12-15T11:12:35.327373+01:00",
+  "review": "pending-human-review",
+  "limitations": [
+    "No exact per-file initial generation timestamps",
+    "No independent human review",
+    "High initial setting owner-reported",
+    "Hash validation does not establish truthful attribution"
+  ]
+}

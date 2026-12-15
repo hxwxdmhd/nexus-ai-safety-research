@@ -3,7 +3,7 @@ message: "Cite this repository version and the original primary sources."
 title: "NEXUS — Open AI Safety and Human Alignment Research"
 type: software
 authors:
-  - name: "NEXUS contributors"
+  - name: "hxwxdmhd (sole maintainer; AI-generated initial content)"
 version: 0.1.0
 date-released: 2026-12-15
 repository-code: "https://github.com/hxwxdmhd/nexus-ai-safety-research"
